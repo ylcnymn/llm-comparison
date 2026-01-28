@@ -1,0 +1,25 @@
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/venv/
+**/env/
+
+# Node
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/.env*.local
+**/.vercel
