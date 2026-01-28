@@ -10,6 +10,18 @@ The LLM Comparison & Verification Tool is a platform designed for AI researchers
 
 ---
 
+## Project Vision & Purpose
+
+This project was developed as a technical showcase to demonstrate advanced full-stack development skills and the practical orchestration of Large Language Models. 
+
+The core objectives are:
+- **Architecture Showcase**: Demonstrating how to build a high-performance, asynchronous backend (FastAPI) integrated with a state-of-the-art frontend (Next.js 15).
+- **Logical Foundation**: Exhibiting the logic behind parallel LLM execution and the "LLM-as-a-Judge" pattern for automated verification.
+- **Extensibility**: Serving as a robust, production-ready base that can be further developed with features like RAG, custom agents, or deeper benchmarking metrics.
+- **Full-Stack Proficiency**: Showcasing modern development workflows, containerization with Docker, and clean, minimalist UI/UX design.
+
+---
+
 ## Technology Stack & Rationale
 
 This project utilizes a modern, high-performance stack chosen for specific architectural benefits:
@@ -64,7 +76,7 @@ OPENAI_API_KEY=your_key_here
 ANTHROPIC_API_KEY=your_key_here
 ```
 
-### ⚠️ Security Warning
+### Security Warning
 - **Environment Variables**: Never commit your `.env` file to version control. A `.gitignore` has been included to prevent this.
 - **CORS**: The current backend is configured with `allow_origins=["*"]` for development ease. For production deployment, restrict this to your specific domain.
 - **Local Storage**: Model configurations and chat history are stored in your browser's local storage. Avoid using this on shared/public computers.
